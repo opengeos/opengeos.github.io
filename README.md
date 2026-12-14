@@ -40,6 +40,7 @@ A growing stack of pure-Rust geospatial tools: no GDAL, PROJ, or other native li
 - [rustgis-official-plugins](https://github.com/opengeos/rustgis-official-plugins) Basemaps, historical imagery, vector tools and more, as sandboxed WebAssembly modules
 - [rustgis-nasa-opera](https://github.com/opengeos/rustgis-nasa-opera) NASA OPERA surface water, disturbance, and SAR products in RustGIS
 - [terrio](https://github.com/opengeos/terrio) Raster and vector data I/O
+- [geoai-rs](https://github.com/opengeos/geoai-rs) Pure-Rust GeoAI inference (Segment Anything, DINOv2 change detection, SegFormer, CLIP/SigLIP) on GeoTIFFs and COGs
 - [lidar-rs](https://github.com/opengeos/lidar-rs) Nested depression delineation, LiDAR gridding, and fill-and-spill inundation simulation
 - [richdem-rs](https://github.com/opengeos/richdem-rs) DEM hydrologic and terrain analysis (a Rust port of RichDEM)
 - [opera-rs](https://github.com/opengeos/opera-rs) Search, visualize, and analyze NASA OPERA data (CLI, MCP, Rust, Python)

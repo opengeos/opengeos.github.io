@@ -10,12 +10,6 @@ Join our [Discord server](https://discord.gg/UgZecTUq5P) or [Zulip chat](https:/
 
 [![Discord](https://dcbadge.limes.pink/api/server/https://discord.gg/UgZecTUq5P)](https://discord.gg/UgZecTUq5P)
 
-## 🔐 OAuth Application
-
-Open Geospatial Solutions is the public home page for the Open Geospatial Solutions OAuth application. The app is used by OpenGeoS geospatial tools, notebooks, plugins, and web applications to let users sign in with Google and, only after user consent, connect to the Google services needed for geospatial workflows such as mapping, data access, catalog exploration, and analysis.
-
-The app requests only the Google permissions required by the specific OpenGeoS tool a user chooses to run. User data is used to provide the requested geospatial workflow and is handled according to the [Privacy Policy](https://opengeos.org/privacy/) and [Terms of Service](https://opengeos.org/terms/).
-
 ## ⭐ Flagship Projects
 
 - [GeoLibre](https://geolibre.app) A lightweight, cloud-native GIS that runs in the browser, on the desktop, on mobile, and inside Jupyter
